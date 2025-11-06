@@ -2,7 +2,6 @@ import logo from './logo.svg';
 import './App.css';
 import Header from './header';
 import { useState } from 'react';
-import Add_event from './add_event';
 
 function App() {
   const [currentDate, setCurrentDate] = useState(new Date());
@@ -89,8 +88,7 @@ function App() {
         ))}
       </div>
       <div className="calendar-grid">{generateCalendar()}</div>
-      <Add_event selectedDate={selectedDate} setEventText={setEventText} handleAddEvent={handleAddEvent} eventText={eventText}/>
-    </div>
+   </div>
   );
 }
 
